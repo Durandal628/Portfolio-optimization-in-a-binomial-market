@@ -17,7 +17,10 @@ __pycache__/
 MH6832_Assignment.pdf
 MH6832_Report_Template.tex
 微信图片_*.png
-MH6832_Report_overleaf.zip
+overleaf_upload/
+overleaf_upload.zip
+MH6832_Report_overleaf/
+Report.pdf
 
 # The report is submitted separately as a PDF
 MH6832_Report.tex
