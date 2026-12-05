@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# macOS / external-drive metadata
+.DS_Store
+._*
+
+# LaTeX build files
+*.aux
+*.log
+*.out
+*.synctex.gz
+
+# Course hand-outs and local helper files (not part of the submission)
+MH6832_Assignment.pdf
+MH6832_Report_Template.tex
+微信图片_*.png
+MH6832_Report_overleaf.zip
+
+# The report is submitted separately as a PDF
+MH6832_Report.tex
+MH6832_Report.pdf
